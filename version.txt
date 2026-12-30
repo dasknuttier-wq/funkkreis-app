@@ -1,0 +1,6 @@
+nummer=9
+version=0.9
+teile=3
+groesse=104360375
+sha256=c6afb9dfa063bce1a6b8492e4405d2125a06ddbac4aed749904fc31125b54eb3
+iv=14c904f2d1e883c147afbf8035dd848a
