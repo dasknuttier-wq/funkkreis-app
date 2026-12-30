@@ -1,6 +1,6 @@
-nummer=9
-version=0.9
+nummer=10
+version=0.10
 teile=3
 groesse=104360375
-sha256=c6afb9dfa063bce1a6b8492e4405d2125a06ddbac4aed749904fc31125b54eb3
-iv=14c904f2d1e883c147afbf8035dd848a
+sha256=83a4cd925af02766f4be16f9121dfa7c5c2656caed81fad8491edd822762b8eb
+iv=f28309dcef5e664cbcefad47c766f46c
