@@ -1,0 +1,6 @@
+nummer=15
+version=0.15
+teile=3
+groesse=105671219
+sha256=553aec11ee4a7aa5dba5f5b096f6fb0e8c0fcd863c485c8342e1375a5a6a31c1
+iv=b869f82fcaea8c575cebad1b8ee995dc
