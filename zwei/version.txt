@@ -1,6 +1,6 @@
-nummer=17
-version=0.17
+nummer=18
+version=0.18
 teile=3
 groesse=105675315
-sha256=cd91abbb3cc2aab6b2eccdb6efe4cee5af85f584c9e6f3fa692c91d4d5721418
-iv=662007100d7196ce479b85f1df8d4f3f
+sha256=efa508830e0a9a2b31328a4478a3a7a992584953e47e8e995b0d2e2cae83e56c
+iv=ac8cbfa5458e433f45aa0cec3a620f0f
