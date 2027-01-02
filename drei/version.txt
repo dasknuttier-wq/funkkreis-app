@@ -1,0 +1,6 @@
+nummer=19
+version=0.19
+teile=3
+groesse=105695795
+sha256=bf39ac51c431e8829aeaad11299b543f2da654562da4f5f5cbe927d2b382a23d
+iv=bf7ba65203f83d8dea7eb1a7a97ffa9b
